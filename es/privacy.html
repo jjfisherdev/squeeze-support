@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Squeeze: Política de privacidad</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0B161B; color: #F2F7F7;
+         font: 17px/1.6 -apple-system, "SF Pro Rounded", "Segoe UI", sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-size: 30px; margin: 0 0 4px; }
+  .tag { color: #93ABB3; margin: 0 0 32px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; color: #FFD166; }
+  p, li { color: #C9D6DA; }
+  a { color: #2EE6C8; }
+  .lang { margin: 48px 0 0; font-size: 14px; color: #93ABB3; }
+  .lang a { color: #93ABB3; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Squeeze: Política de privacidad</h1>
+  <!-- Reescrita para Squeeze 2.0 (anuncios para todos los jugadores, verificación de edad). Cubre también la 1.x: misma dirección.
+       Actualizada para la 2.1: archivo de configuración, anuncios con recompensa opcionales, recordatorios locales, compartir la Pregunta del día, datos de racha en el dispositivo.
+       Actualizada para la 2.2: anuncios con recompensa, recordatorios, la Pregunta del día, su opción de compartir y la racha eliminados (ahora solo 2.1);
+       anuncios cada 2 o 3 partidas; los datos y recordatorios que dejó la 2.1 se borran al iniciarse la app. -->
+  <p class="tag">En vigor desde el 26 de octubre de 2026</p>
+
+  <h2>En resumen</h2>
+  <p><strong>Squeeze en sí no recopila nada sobre ti.</strong> No hay cuentas, ni
+  registro, ni analíticas, y el juego funciona totalmente sin conexión. Desde la
+  versión 2.0, Squeeze muestra anuncios ocasionales a través de Google AdMob, que
+  recibe datos limitados del dispositivo para entregarlos; desde la versión 2.2, al
+  final de cada dos o tres partidas y cuando cambias de pregunta más de dos veces
+  en una partida. Los anuncios no son personalizados, Squeeze nunca pide rastrearte,
+  y no hay nada a la venta dentro de la app. Desde la versión 2.1, Squeeze también
+  descarga un pequeño archivo de configuración de este sitio web al iniciarse. Solo
+  la versión 2.1 podía además reproducir un anuncio que tú elegías ver a cambio de
+  una recompensa y, solo si lo pedías, recordarte la Pregunta del día con
+  notificaciones programadas en tu dispositivo; la versión 2.2 eliminó ambas cosas.
+  Las versiones anteriores a la 2.0 no muestran anuncios y no contienen ningún
+  software publicitario.</p>
+
+  <h2>Publicidad (Google AdMob)</h2>
+  <p>El SDK Google Mobile Ads se ejecuta dentro de la app. Solo en la versión 2.1,
+  también podías elegir ver un anuncio con recompensa (para reparar una racha, para
+  conseguir un comodín Rain Check adicional o para cambiar de pregunta otra vez):
+  se reproducía solo cuando tocabas un botón marcado AD (anuncio), con el mismo SDK
+  de Google, la misma configuración no personalizada y los mismos tipos de datos que
+  los demás anuncios. La versión 2.2 no tiene anuncios con recompensa. Para mostrar
+  y medir los anuncios y para prevenir el fraude, Google puede recibir tu dirección
+  IP (que indica tu ubicación aproximada), identificadores del dispositivo,
+  información sobre los anuncios que ves y tocas, y diagnósticos de la app, como
+  datos de fallos y de rendimiento. Squeeze solicita
+  <strong>únicamente anuncios no personalizados</strong>: los anuncios no se basan
+  en tus intereses ni en tu actividad en otras apps, Squeeze nunca pide permiso para
+  rastrearte, y los anuncios se limitan a contenido apto para todas las edades. En
+  el EEE, el Reino Unido y Suiza, la herramienta de consentimiento de Google te pide
+  tu elección antes de cualquier anuncio; puedes cambiarla en cualquier momento con
+  el botón Opciones de privacidad de la pantalla de inicio de Squeeze. Google trata
+  estos datos según sus propias políticas:
+  <a href="https://policies.google.com/privacy?hl=es">Política de Privacidad de
+  Google</a> y
+  <a href="https://policies.google.com/technologies/partner-sites?hl=es">Cómo
+  utiliza Google la información de sitios web o aplicaciones que utilizan sus
+  servicios</a>.</p>
+
+  <h2>Archivo de configuración (versión 2.1 y posteriores)</h2>
+  <p>Cuando Squeeze se inicia, descarga un pequeño archivo de configuración de este
+  sitio web
+  (<a href="../config/v1.json">jjfisherdev.github.io/squeeze-support/config/v1.json</a>)
+  que puede activar o desactivar funciones y ajustar el juego, por ejemplo la
+  frecuencia con la que aparecen los anuncios o si se ofrece VS IA. La solicitud no
+  contiene ningún identificador, ninguna cuenta y nada sobre ti ni sobre tus
+  partidas. Como ocurre con cualquier sitio web, el proveedor de alojamiento del
+  sitio, GitHub, recibe la dirección IP de tu dispositivo e información estándar de
+  la solicitud (como la hora de la solicitud) para entregar el archivo, y puede
+  conservarlas en sus registros por motivos de seguridad conforme a la
+  <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">Declaración
+  de privacidad general de GitHub</a>. Nosotros no recibimos esos registros. Si la
+  descarga falla, Squeeze simplemente usa su configuración integrada.</p>
+
+  <h2>Recordatorios (solo versión 2.1)</h2>
+  <p>Después de tu primera Pregunta del día, la versión 2.1 te preguntaba si querías
+  un recordatorio; iOS pedía permiso para las notificaciones solo si decías que sí.
+  Los recordatorios eran notificaciones locales: Squeeze las programaba en tu
+  dispositivo, con la pregunta de ese día como texto, como máximo una al día y nunca
+  entre las 22:00 y las 8:00. No intervenía ningún servicio de notificaciones push
+  ni ningún servidor, y no se enviaba nada a ningún sitio. La versión 2.2 no tiene
+  recordatorios y nunca pide permiso para las notificaciones; al iniciarse, elimina
+  cualquier recordatorio que la versión 2.1 hubiera programado.</p>
+
+  <h2>Compartir un resultado de la Pregunta del día (solo versión 2.1)</h2>
+  <p>En la versión 2.1, el botón SHARE (compartir) abría la hoja para compartir de
+  Apple con una línea de texto, por ejemplo “Squeeze Daily #12 · inside ±8% · 🔥 5”:
+  tu resultado y tu racha, nunca la respuesta. Tú elegías adónde iba, o cancelabas.
+  Squeeze en sí no enviaba nada ni recibía nada. La versión 2.2 no tiene Pregunta
+  del día ni opción de compartir.</p>
+
+  <h2>Verificación de edad</h2>
+  <p>Algunos lugares exigen que las apps respeten la edad del jugador y la
+  aprobación de su padre o madre (por ejemplo, Texas, desde junio de 2026). Squeeze
+  le pregunta a Apple si una ley así se aplica en tu caso, y solo si es así, iOS
+  pregunta si se comparte tu rango de edad (por ejemplo, de 13 a 15 años) con
+  Squeeze mediante la función Declared Age Range de Apple. El rango de edad se queda
+  en tu dispositivo y nunca se nos envía. Squeeze lo usa solo para dos cosas: para
+  indicarle a Google que trate las solicitudes de anuncios como las de un niño o las
+  de un adolescente (Google recibe esa indicación, no tu rango de edad) y, cuando el
+  padre o la madre debe aprobar los cambios de la app, para mantener los anuncios
+  desactivados hasta que lo apruebe a través de Apple. Squeeze solo recuerda si se
+  dio esa aprobación.</p>
+
+  <h2>Ubicación (modo “Cerca de ti”)</h2>
+  <p>Si eliges el modo opcional Cerca de ti, Squeeze pide permiso de ubicación solo
+  al usar la app para poder elegir preguntas sobre los lugares que te rodean. Tus
+  coordenadas se comparan con una base de datos de lugares que viene dentro de la
+  app, en tu dispositivo. Tu ubicación se usa solo en la memoria de trabajo de la
+  app, y solo en ese modo: nunca se guarda en tu dispositivo, nunca se transmite y
+  nunca se comparte con nadie, incluidos nosotros y Google. Rechazar o revocar el
+  permiso simplemente cambia la app al modo Al azar.</p>
+
+  <h2>Datos guardados en tu dispositivo</h2>
+  <p>Squeeze guarda una pequeña cantidad de datos de forma local para que el juego
+  funcione: tu idioma, tu elección entre Al azar y Cerca de ti y la duración de las
+  partidas, si ya viste la ronda de demostración (y, desde la versión 2.1, si la app
+  se descargó por primera vez o se actualizó desde una versión anterior, para que
+  una actualización nunca la repita), los contadores que espacian los anuncios
+  (partidas jugadas, partidas desde el último anuncio y cuántas esperar, la hora del
+  último anuncio) y, donde se aplica la verificación de edad, si el padre o la madre
+  aprobó los anuncios. Desde la versión 2.1 también guarda si juegas con dos
+  jugadores o contra la IA, el nivel de la IA y el último archivo de configuración.
+  La versión 2.1 también guardaba tu racha, tus comodines Rain Check y tus
+  resultados de la Pregunta del día, una estimación de cuánto suelen acercarse tus
+  respuestas, la hora a la que solías jugar la Pregunta del día y tu elección sobre
+  los recordatorios; la versión 2.2 los borra al iniciarse. Estos datos se quedan en
+  tu dispositivo, nosotros no hacemos copia de seguridad de ellos en ningún sitio, y
+  se eliminan por completo cuando borras la app.</p>
+
+  <h2>Versiones anteriores a la 2.0</h2>
+  <p>Squeeze 1.x no tiene anuncios. Si ahí le añades una foto a tu héroe, la eliges
+  con el selector de fotos de Apple; se queda solo en tu dispositivo y nunca se
+  sube. Sus fotos de fondo son imágenes con licencia Creative Commons y de dominio
+  público de Wikimedia Commons, acreditadas en la página
+  <a href="../credits.html">Créditos de las fotos</a>; vienen dentro de la app y
+  nunca se descargan.</p>
+
+  <h2>Terceros</h2>
+  <p>Desde la versión 2.0, Squeeze incluye el SDK Google Mobile Ads y la herramienta
+  de consentimiento de Google. Desde la versión 2.1, el archivo de configuración
+  está alojado en GitHub Pages. La verificación de edad (y, en la versión 2.1, los
+  recordatorios) usa los frameworks propios de Apple, en el dispositivo.</p>
+
+  <h2>Niños</h2>
+  <p>Squeeze es un juego familiar apto para todas las edades, pero no está dirigido
+  a niños. Los anuncios no son personalizados y están restringidos a contenido apto
+  para todas las edades. Cuando la verificación de edad de Apple le indica a Squeeze
+  que un jugador tiene menos de 13 años, las solicitudes de anuncios se marcan para
+  recibir el tratamiento destinado a niños, y de 13 a 17 años, el destinado a
+  adolescentes. Squeeze no recopila información personal de niños.</p>
+
+  <h2>Cambios</h2>
+  <p>Si esta política cambia alguna vez, la versión actualizada se publicará en esta
+  dirección con una nueva fecha de entrada en vigor.</p>
+
+  <h2>Contacto</h2>
+  <p>¿Preguntas? Escribe a <a href="mailto:jjhlee92@gmail.com">jjhlee92@gmail.com</a>.</p>
+  <nav class="lang" aria-label="Idioma">
+    <a href="../privacy.html" hreflang="en" lang="en">English</a> · <a href="../fr/privacy.html" hreflang="fr" lang="fr">Français</a> · <span aria-current="page">Español</span>
+  </nav>
+</main>
+</body>
+</html>
