@@ -20,8 +20,9 @@
     "enabled": true
   },
   "ads": {
-    "everyMin": 2,
-    "everyMax": 3,
-    "restSeconds": 180
+    "enabled": false,
+    "everyMin": 10,
+    "everyMax": 10,
+    "restSeconds": 1800
   }
 }
